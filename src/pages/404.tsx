@@ -26,7 +26,11 @@ const NotFoundPage = () => {
 }
 
 export const Head = ({ location }: HeadProps) => (
-  <FlovanHead title="Page not found" pathname={location.pathname} />
+  <FlovanHead
+    title="Page not found"
+    description="This page does not exist on flovan.be. Head back to the homepage to find what you were looking for."
+    pathname={location.pathname}
+  />
 )
 
 export default NotFoundPage

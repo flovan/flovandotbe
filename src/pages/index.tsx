@@ -127,8 +127,37 @@ const HomePage = (props: PageProps<Queries.IndexPageQuery>) => {
   )
 }
 
+const identity = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  '@id': 'https://flovan.be/#org',
+  name: 'Flovan',
+  url: 'https://flovan.be/',
+  logo: 'https://flovan.be/icons/icon-512x512.png',
+  email: 'hello@flovan.be',
+  description:
+    'Flovan is a one-person studio that designs and builds websites and web applications, tailored to the needs of each business.',
+  founder: {
+    '@type': 'Person',
+    '@id': 'https://flovan.be/#florian',
+    name: 'Florian Vanthuyne',
+    url: 'https://flovan.be/info',
+    sameAs: ['https://www.linkedin.com/in/flovan', 'https://github.com/flovan'],
+  },
+  sameAs: ['https://www.linkedin.com/in/flovan', 'https://github.com/flovan'],
+}
+
 export const Head = ({ location }: HeadProps) => (
-  <FlovanHead title="Webdesign & development" pathname={location.pathname} />
+  <FlovanHead
+    title="Webdesign & development"
+    description={identity.description}
+    pathname={location.pathname}
+  >
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(identity) }}
+    />
+  </FlovanHead>
 )
 
 export const query = graphql`
