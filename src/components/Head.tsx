@@ -1,23 +1,28 @@
+import { PropsWithChildren } from 'react'
+
 import Assets from './Assets'
 import SEO from './Seo'
 
-interface HeadProps {
+type HeadProps = PropsWithChildren<{
   title?: string
+  description: string
   pathname: string
-}
+}>
 
 /**
  * This `Head` component is intended to be exported from a Gatsby Page
- * component (/src/pages), so every page gets the same title format, canonical
- * link and assets.
+ * component (/src/pages), so every page gets the same title format,
+ * description, link preview tags, canonical link and assets.
  */
-const Head = ({ title, pathname }: HeadProps) => {
+const Head = ({ title, description, pathname, children }: HeadProps) => {
   const seoTitle = title === undefined ? 'Flovan' : `Flovan — ${title}`
 
   return (
     <>
       <html lang="en" />
-      <SEO title={seoTitle} pathname={pathname} />
+      <SEO title={seoTitle} description={description} pathname={pathname}>
+        {children}
+      </SEO>
       <Assets />
     </>
   )

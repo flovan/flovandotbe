@@ -7,7 +7,8 @@ const config: GatsbyConfig = {
   siteMetadata: {
     title: 'Flovan',
     siteUrl: 'https://flovan.be',
-    description: 'Webdesign & development studio',
+    description:
+      'Flovan is a one-person studio that designs and builds websites and web applications, tailored to the needs of each business.',
   },
   graphqlTypegen: {
     typesOutputPath: `./src/types/gatsby.d.ts`,

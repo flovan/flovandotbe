@@ -1,0 +1,17 @@
+# Flovan
+
+> Flovan is a one-person studio, run by Florian Vanthuyne, that designs and builds websites and web applications, tailored to the needs of each business.
+
+Flovan takes on anything from a basic web presence, a portfolio or an online store to a complex bespoke web application, as well as ad hoc work and consultancy. Get in touch at hello@flovan.be.
+
+## Pages
+
+- [Home](https://flovan.be/): what Flovan does, with a few recent projects
+- [What I do](https://flovan.be/info): services, ways of working and clients
+- [Get in touch](https://flovan.be/contact): how to reach Flovan
+- [Code](https://flovan.be/code): how this website is built
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/flovan)
+- [GitHub](https://github.com/flovan)

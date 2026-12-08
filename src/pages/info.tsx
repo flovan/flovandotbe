@@ -259,7 +259,11 @@ const InfoPage = (props: PageProps<Queries.InfoPageQuery>) => {
 }
 
 export const Head = ({ location }: HeadProps) => (
-  <FlovanHead title="What I do" pathname={location.pathname} />
+  <FlovanHead
+    title="What I do"
+    description="Flovan designs and builds web presences, portfolios, online stores and bespoke web applications, and takes on ad hoc work and consultancy."
+    pathname={location.pathname}
+  />
 )
 
 export const query = graphql`

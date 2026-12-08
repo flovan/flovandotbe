@@ -91,7 +91,11 @@ const ContactPage = () => {
 }
 
 export const Head = ({ location }: HeadProps) => (
-  <FlovanHead title="Get in touch" pathname={location.pathname} />
+  <FlovanHead
+    title="Get in touch"
+    description="Tell Flovan about your project or your needs: email hello@flovan.be, or find Florian on LinkedIn and GitHub."
+    pathname={location.pathname}
+  />
 )
 
 export default ContactPage

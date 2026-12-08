@@ -69,7 +69,11 @@ const CodePage = () => {
 }
 
 export const Head = ({ location }: HeadProps) => (
-  <FlovanHead title="Code" pathname={location.pathname} />
+  <FlovanHead
+    title="Code"
+    description="How flovan.be is built: a statically generated Gatsby site written in TypeScript and React, styled with Tailwind, with its source on GitHub."
+    pathname={location.pathname}
+  />
 )
 
 export default CodePage
